@@ -55,6 +55,72 @@ Definition: hit lightly with a picking motion Lemmas: [Lemma('peck.v.01.peck'), 
 Definition: eat intermittently; take small bites of Lemmas: [Lemma('nibble.v.03.nibble'), Lemma('nibble.v.03.pick'), Lemma('nibble.v.03.piece')]
 ```
 
+We can get the names associated with each lemma for each synset
+
+```python
+>>> for syn in wn.synsets("picked", lang="eng"):
+...     for l in syn.lemmas():
+...             print("Definition: {} Lemmas: {}".format( syn.definition(),l.name()))
+... 
+Definition: select carefully from a group Lemmas: pick
+Definition: look for and gather Lemmas: pick
+Definition: look for and gather Lemmas: pluck
+Definition: look for and gather Lemmas: cull
+Definition: harass with constant criticism Lemmas: blame
+Definition: harass with constant criticism Lemmas: find_fault
+Definition: harass with constant criticism Lemmas: pick
+Definition: provoke Lemmas: pick
+Definition: remove in small bits Lemmas: pick
+Definition: remove unwanted substances from, such as feathers or pits Lemmas: clean
+Definition: remove unwanted substances from, such as feathers or pits Lemmas: pick
+Definition: pilfer or rob Lemmas: pick
+Definition: pay for something Lemmas: foot
+Definition: pay for something Lemmas: pick
+Definition: pull lightly but sharply with a plucking motion Lemmas: pluck
+Definition: pull lightly but sharply with a plucking motion Lemmas: plunk
+Definition: pull lightly but sharply with a plucking motion Lemmas: pick
+Definition: attack with or as if with a pickaxe of ice or rocky ground, for example Lemmas: pick
+Definition: attack with or as if with a pickaxe of ice or rocky ground, for example Lemmas: break_up
+Definition: hit lightly with a picking motion Lemmas: peck
+Definition: hit lightly with a picking motion Lemmas: pick
+Definition: hit lightly with a picking motion Lemmas: beak
+Definition: eat intermittently; take small bites of Lemmas: nibble
+Definition: eat intermittently; take small bites of Lemmas: pick
+Definition: eat intermittently; take small bites of Lemmas: piece
+>>> 
+>>> 
+>>> 
+>>> 
+>>> for syn in wn.synsets("picked", lang="eng"):
+...     for l in syn.lemmas():
+...             print("Synset Definition: {}, Lemmas Names: {}".format( syn.definition(),l.name()))
+... 
+Synset Definition: select carefully from a group, Lemmas Names: pick
+Synset Definition: look for and gather, Lemmas Names: pick
+Synset Definition: look for and gather, Lemmas Names: pluck
+Synset Definition: look for and gather, Lemmas Names: cull
+Synset Definition: harass with constant criticism, Lemmas Names: blame
+Synset Definition: harass with constant criticism, Lemmas Names: find_fault
+Synset Definition: harass with constant criticism, Lemmas Names: pick
+Synset Definition: provoke, Lemmas Names: pick
+Synset Definition: remove in small bits, Lemmas Names: pick
+Synset Definition: remove unwanted substances from, such as feathers or pits, Lemmas Names: clean
+Synset Definition: remove unwanted substances from, such as feathers or pits, Lemmas Names: pick
+Synset Definition: pilfer or rob, Lemmas Names: pick
+Synset Definition: pay for something, Lemmas Names: foot
+Synset Definition: pay for something, Lemmas Names: pick
+Synset Definition: pull lightly but sharply with a plucking motion, Lemmas Names: pluck
+Synset Definition: pull lightly but sharply with a plucking motion, Lemmas Names: plunk
+Synset Definition: pull lightly but sharply with a plucking motion, Lemmas Names: pick
+Synset Definition: attack with or as if with a pickaxe of ice or rocky ground, for example, Lemmas Names: pick
+Synset Definition: attack with or as if with a pickaxe of ice or rocky ground, for example, Lemmas Names: break_up
+Synset Definition: hit lightly with a picking motion, Lemmas Names: peck
+Synset Definition: hit lightly with a picking motion, Lemmas Names: pick
+Synset Definition: hit lightly with a picking motion, Lemmas Names: beak
+Synset Definition: eat intermittently; take small bites of, Lemmas Names: nibble
+Synset Definition: eat intermittently; take small bites of, Lemmas Names: pick
+Synset Definition: eat intermittently; take small bites of, Lemmas Names: piece
+```
 
 # Research
 * Words: https://describingwords.io/
