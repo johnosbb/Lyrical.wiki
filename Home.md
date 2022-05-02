@@ -35,6 +35,26 @@ eat intermittently; take small bites of
 >>> 
 ```
 
+We can also get the lemmas associated with each definition:
+
+```python
+>>> for syn in wn.synsets("picked", lang="eng"):
+>>>    print("Definition: {} Lemmas: {}".format( syn.definition(),syn.lemmas()))
+
+Definition: select carefully from a group Lemmas: [Lemma('pick.v.01.pick')]
+Definition: look for and gather Lemmas: [Lemma('pick.v.02.pick'), Lemma('pick.v.02.pluck'), Lemma('pick.v.02.cull')]
+Definition: harass with constant criticism Lemmas: [Lemma('blame.v.02.blame'), Lemma('blame.v.02.find_fault'), Lemma('blame.v.02.pick')]
+Definition: provoke Lemmas: [Lemma('pick.v.04.pick')]
+Definition: remove in small bits Lemmas: [Lemma('pick.v.05.pick')]
+Definition: remove unwanted substances from, such as feathers or pits Lemmas: [Lemma('clean.v.02.clean'), Lemma('clean.v.02.pick')]
+Definition: pilfer or rob Lemmas: [Lemma('pick.v.07.pick')]
+Definition: pay for something Lemmas: [Lemma('foot.v.01.foot'), Lemma('foot.v.01.pick')]
+Definition: pull lightly but sharply with a plucking motion Lemmas: [Lemma('pluck.v.04.pluck'), Lemma('pluck.v.04.plunk'), Lemma('pluck.v.04.pick')]
+Definition: attack with or as if with a pickaxe of ice or rocky ground, for example Lemmas: [Lemma('pick.v.10.pick'), Lemma('pick.v.10.break_up')]
+Definition: hit lightly with a picking motion Lemmas: [Lemma('peck.v.01.peck'), Lemma('peck.v.01.pick'), Lemma('peck.v.01.beak')]
+Definition: eat intermittently; take small bites of Lemmas: [Lemma('nibble.v.03.nibble'), Lemma('nibble.v.03.pick'), Lemma('nibble.v.03.piece')]
+```
+
 
 # Research
 * Words: https://describingwords.io/
