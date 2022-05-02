@@ -122,10 +122,22 @@ Synset Definition: eat intermittently; take small bites of, Lemmas Names: pick
 Synset Definition: eat intermittently; take small bites of, Lemmas Names: piece
 ```
 
-# Research
-* Words: https://describingwords.io/
-* Style: https://github.com/Hassaan-Elahi/Writing-Styles-Classification-Using-Stylometric-Analysis
-* Grammar Check: https://rapidapi.com/grammarbot/api/grammarbot/pricing
+# Checking if Nouns related to a Verb contain a particular Synset
+
+```python
+nouns_found=nounify(creator,person)
+
+def nounify(verb_word, target_synset):
+    set_of_related_nouns = set()
+
+    for lemma in wn.lemmas(wn.morphy(verb_word, wn.VERB), pos="v"):
+        for related_form in lemma.derivationally_related_forms():
+            for synset in wn.synsets(related_form.name(), pos=wn.NOUN):
+                if wn.synset(target_synset) in synset.closure(lambda s:s.hypernyms()):
+                    set_of_related_nouns.add(synset)
+
+    return set_of_related_nouns
+```
 
 
 
