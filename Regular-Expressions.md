@@ -80,5 +80,12 @@ Affable
 
 ````
 
+## Remove Paragraph Tags
 
+```sh
+
+Find: (<p>)(.+)(</p>)
+Replace: $2
+
+```
 	.
