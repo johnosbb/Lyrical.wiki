@@ -88,4 +88,21 @@ Find: (<p>)(.+)(</p>)
 Replace: $2
 
 ```
+
+
+# Generic Regular Expressions
+
+## Find words beginning with a sequence of letters
+
+Find: ^wordpattern
+
+If you wish to match lines beginning with the word stop followed by a space:
+
+Find: ^stop\s
+
+Or, if you wish to match lines beginning with the word stop, but followed by either a space or any other non-word character you can use
+
+Find: ^stop\W
+
+
 	.
