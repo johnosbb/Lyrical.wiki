@@ -71,12 +71,19 @@ Replace: "S2 $1"
 Find: (<h4.+>\d{1,100}). (.+[^<])(</h4>)
 Replace: $2
 
+This gives
+
 Abundance
 Ad Infinitum
 Admirable
 Adoration
 Affable
 
+(<h4.+>\d{1,100}) matches the <h4 id="2-1-abundance">1. section
+(.+[^<]) matches the word, for example, Abundance
+(</h4>) matches the remaining part </h4>
+
+These create three groups $1 $2 and $3
 
 ````
 
