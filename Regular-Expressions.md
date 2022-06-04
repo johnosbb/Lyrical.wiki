@@ -97,29 +97,33 @@ Replace: $2
 ```
 ## Remove a colon at the end of a line
 
+```sh
 Find: (.:)$
 Replace: 
+```
 
 ## Add a colon to the end of a line
 
+```sh
 Find: $
 Replace: :
-
+```
 
 
 # Generic Regular Expressions
 
 ## Find words beginning with a sequence of letters
 
+```sh
 Find: ^wordpattern
-
+```
 If you wish to match lines beginning with the word stop followed by a space:
-
+```sh
 Find: ^stop\s
-
+```
 Or, if you wish to match lines beginning with the word stop, but followed by either a space or any other non-word character you can use
-
+```sh
 Find: ^stop\W
-
+```
 
 	.
