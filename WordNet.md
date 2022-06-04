@@ -148,6 +148,9 @@ def nounify(verb_word, target_synset):
 ## How to get all parts of speech designations for a given word
 
 ```python
+
+from nltk.corpus import wordnet
+
 def find_all_pos_for_word(target):
     wordnet_tag_map = {
         'n': 'Noun',
