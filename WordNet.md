@@ -149,7 +149,27 @@ def nounify(verb_word, target_synset):
 
 ```python
 
+
+
 from nltk.corpus import wordnet
+spacy_tag_map = {
+    'n': 'NN',
+    's': 'JJ',
+    'a': 'JJ',
+    'r': 'RB',
+    'v': 'VB'
+}
+
+
+def find_all_synonyms_for_word(target):
+
+    synonyms = wordnet.synsets(target)
+    allSynSet = set()
+    for synset in synonyms:
+        word = synset.name().split('.')[0]
+        allSynSet.add(word)
+    return list(allSynSet)
+
 
 def find_all_pos_for_word(target):
     wordnet_tag_map = {
@@ -169,4 +189,14 @@ def find_all_pos_for_word(target):
         if(word == target):
             partsOfSpeech.add(partOfSpeech)
         return list(partsOfSpeech)
+
+
+word = "great"
+partsOfSpeech = find_all_pos_for_word(word)
+for pos in partsOfSpeech:
+    print(f'Word: {word}, Part Of Speech: {pos}')
+synonyms = find_all_synonyms_for_word(word)
+for eachWord in synonyms:
+    print(f'Word: {word}, Synonyms: {eachWord}')
+
 ```
