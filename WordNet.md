@@ -1,5 +1,7 @@
 # WordNet
 
+# Get All Synsets For A Word
+
 To get all synsets for a word we can do the following in a python shell:
 ```python
 >>> from nltk.corpus import wordnet as wn
@@ -34,6 +36,9 @@ hit lightly with a picking motion
 eat intermittently; take small bites of
 >>> 
 ```
+
+## Lemmatisation
+
 Lemmatisation (or lemmatization) in linguistics is the process of grouping together the inflected forms of a word so they can be analysed as a single item, identified by the word's lemma, or dictionary form. 
 We can also get the lemmas associated with each definition:
 
@@ -122,7 +127,7 @@ Synset Definition: eat intermittently; take small bites of, Lemmas Names: pick
 Synset Definition: eat intermittently; take small bites of, Lemmas Names: piece
 ```
 
-# Checking if Nouns related to a Verb contain a particular Synset
+## Checking if Nouns related to a Verb contain a particular Synset
 
 ```python
 nouns_found=nounify(creator,person)
@@ -139,5 +144,26 @@ def nounify(verb_word, target_synset):
     return set_of_related_nouns
 ```
 
+
+## How to get all parts of speech designations for a given word
+
+def find_all_pos_for_word(target):
+    wordnet_tag_map = {
+        'n': 'Noun',
+        's': 'Adjective',
+        'a': 'Adjective',
+        'r': 'Adverb',
+        'v': 'Verb'
+    }
+    synonyms = wordnet.synsets(target)
+    partsOfSpeech = set()
+    for synset in synonyms:
+        fullName = synset.name()
+        pos = synset.pos()
+        partOfSpeech = wordnet_tag_map.get(syn.pos())
+        word = synset.name().split('.')[0]
+        if(word == target):
+            partsOfSpeech.add(partOfSpeech)
+        return list(partsOfSpeech)
 
 
