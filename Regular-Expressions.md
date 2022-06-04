@@ -95,6 +95,16 @@ Find: (<p>)(.+)(</p>)
 Replace: $2
 
 ```
+## Remove a colon at the end of a line
+
+Find: (.:)$
+Replace: 
+
+## Add a colon to the end of a line
+
+Find: $
+Replace: :
+
 
 
 # Generic Regular Expressions
