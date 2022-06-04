@@ -164,7 +164,7 @@ def find_all_pos_for_word(target):
     for synset in synonyms:
         fullName = synset.name()
         pos = synset.pos()
-        partOfSpeech = wordnet_tag_map.get(syn.pos())
+        partOfSpeech = wordnet_tag_map.get(synset.pos())
         word = synset.name().split('.')[0]
         if(word == target):
             partsOfSpeech.add(partOfSpeech)
