@@ -19,14 +19,14 @@ These special characters are often called “metacharacters”. Most of them are
 ## Put Everything in quotes
 ```sh
 Find: .+
-Replace: "S0"
+Replace: "$0"
 ```
 
 
 ## Remove quotes
 ```sh
 Find: "(.+)"
-Replace: S1
+Replace: $1
 
 Replace everything in quotes "(.+)" This creates a grouping (), then $1 refers to the first group
 
@@ -51,7 +51,7 @@ Replace: "S2 $1"
 to Match any single character (except a line break), we use a .
 Text: yearn
 Find: y.
-Replace: "S2 $1"
+Replace: "$2 $1"
  (\w) creates a group consisting of a single word
 
 ```
