@@ -137,8 +137,12 @@ font-family:'Z003','Verdana'; font-weight:456; font-style:italic;
 Remove the second font entry
 
 ```regex
-(font-family:)('.+'),('.+')
-$1$3
+Find: (font-family:)('.+'),('.+')
+Replace: $1$3
+```
+
+```html
+font-family:'Verdana'; font-weight:456; font-style:italic;
 ```
 
 	.
